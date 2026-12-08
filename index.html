@@ -34,6 +34,8 @@
         width: auto;
         height: calc(clamp(2.35rem, 6.2vw, 3.3rem) * 1.05 + 6.4675rem);
       }
+      /* Keep the Meta focus in parentheses on one line, together */
+      .roles .nowrap { white-space: nowrap; }
     }
   </style>
   <script type="application/ld+json">
@@ -74,7 +76,7 @@
         <h1>Ming Yin</h1>
         <p class="roles">
           PhD student, Duke University<br>
-          Research Scientist Intern, Meta
+          Research Scientist Intern, Meta <span class="nowrap">(LLM Agent RSI &amp; Post-training)</span>
         </p>
         <ul class="contact">
           <li><a href="mailto:ming.yin@duke.edu">Email</a></li>
